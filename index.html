@@ -2290,8 +2290,8 @@ function openAbout(){
     ]));
     body.insertAdjacentHTML('beforeend',
       T('<div class="group-title">Исходный код</div>','<div class="group-title">Source code</div>') +
-      '<div class="soon-card"><img class="gh-img" alt="GitHub" src="' + GH_IMG + '"><b>GitHub</b>' +
-      T('<span>Репозиторий с кодом и обновлениями</span><em>Скоро</em></div>','<span>Code repository and updates</span><em>Soon</em></div>'));
+      '<a class="soon-card" href="https://github.com/hokago00/aoiBYOK" target="_blank" rel="noopener" style="color:inherit;text-decoration:none"><img class="gh-img" alt="GitHub" src="' + GH_IMG + '"><b>GitHub</b>' +
+      T('<span>Репозиторий с кодом и обновлениями</span><em>Открыть</em></a>','<span>Code repository and updates</span><em>Open</em></a>'));
   }, {key:'sheet:about'});
 }
 function openSettings(){
